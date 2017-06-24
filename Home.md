@@ -1,14 +1,24 @@
 # Accessibility Viewer (aViewer)
 
+[[images/aviewer-overview.png|alt=aViewer interface overview]]
+
 ## Features
 
 - Exposes MSAA, iAccessible2, ARIA, HTML DOM and [UI Automation](https://en.wikipedia.org/wiki/Microsoft_UI_Automation) properties. **Note:** UIA properties will only be displayed for browsers that support it i.e. Internet Explorer, same goes for IA2 which is supported in FireFox and Chrome, but not IE.
 - Displays a navigable [accessibility tree](https://www.w3.org/TR/wai-aria-implementation/#def_accessibility_tree). The tree scope can be customized via the ‘view’ menu.
 - Accessibility properties, accessibility tree and HTML code panes.
 - Customize which MSAA, IAccessible2 and UIA properties to display via the settings dialog.
+ 
+  [[images/aviewer-settings.png|alt=aViewer's settings, showing the various MSAA/IAccessible2/UIA properties that can be selectively displayed]]
 - Show balloon tip with MSAA, IA2 and HTML code information on element hover, focus or as you navigate the accessibility tree. Information to display in the balloon tip can be customized by using the View <kbd>ALT + V</kbd> menu – ‘balloon tips’ sub menu.
+
+  [[images/aviewer-balloon.png|alt=A focused submit button in a web page, with a ballon tooltip showing its relevant MSAA properties]]
 - Customize what to display via the view menu <kbd>ALT + V</kbd>:
-- [IAccessible2 relations](http://accessibility.linuxfoundation.org/a11yspecs/ia2/docs/html/interface_i_accessible_relation.html) are  listed in the object information tree view. What this means is that if an element has an associated label which is associated using the IA2 labelledby relation type (for example, this relation is used extensively in FireFox) or it has any of the [ARIA relationship attributes](https://www.w3.org/TR/wai-aria-1.1/#attrs_relationships) (also supported in FireFox) you can select the relation  target in the tree view and the element it is referenced by will be highlighted in the page:
+
+  [[images/aviewer-view-select-display.png|alt=aViewer's 'View > Select Display' menu]]
+- [IAccessible2 relations](http://accessibility.linuxfoundation.org/a11yspecs/ia2/docs/html/interface_i_accessible_relation.html) are  listed in the object information tree view. What this means is that if an element has an associated label which is associated using the IA2 labelledby relation type (for example, this relation is used extensively in FireFox) or it has any of the [ARIA relationship attributes](https://www.w3.org/TR/wai-aria-1.1/#attrs_relationships) (also supported in FireFox) you can select the relation  target in the tree view and the element it is referenced by will be highlighted in the page.
+
+  [[images/aviewer-relation2.png|alt=aViewer showing an outline to denote relationship between two elements associated via aria-labelledby and aria-describedby]]
 
 ## The aViewer toolbar
 
